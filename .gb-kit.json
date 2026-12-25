@@ -5,6 +5,6 @@
   "host": "pages",
   "client": "src/gb",
   "store": "d1",
-  "freePlay": false,
+  "freePlay": true,
   "noCap": false
 }
