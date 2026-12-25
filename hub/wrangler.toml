@@ -11,4 +11,6 @@ database_name = "ttak1-rocket-hub"
 database_id = "9a2348f0-bc4d-427b-bf94-925f2478027c"
 
 [vars]
+# 시작 앞 문제 창 없음(2026-12-25 사용자 «게임 시작까지 관문이 너무 많으면 나가버린다 · 다른 선행쌤게임도 확인») — 이 게임은 판 안에서 문제를 푼다
+FREE_PLAY = "1"
 DIRECT_ORIGINS = "https://ttak1.pages.dev,https://*.ttak1.pages.dev,https://ttak1-rocket.pages.dev,https://*.ttak1-rocket.pages.dev"   # 직결(키트 direct.sh) — 무료 계정 Pages 함수 공용 한도와 무관하게 순위
